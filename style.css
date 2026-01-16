@@ -174,10 +174,10 @@ input[type="button"] {
 
 .img2 img {
     width: 400px;
-    height: 75vh;
-    border-radius: 20px;
+    height: 65vh;
+    border-radius: 200px;
     margin-left: 50px;
-    margin-top: 25px;
+    margin-top: 50px;
 }
 
 .content1 {
@@ -297,11 +297,10 @@ input[type="button"] {
     animation: slider 10s linear infinite;
 }
 
-.prop{
+.prop img{
     flex-shrink: 0;
     height: 60vh;
     width: 30vw;
-    background-color: aqua;
     padding: 20px;
     border-radius: 15px;
 }
