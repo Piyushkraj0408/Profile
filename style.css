@@ -26,11 +26,6 @@ nav {
     margin-left: 5vw
 }
 
-/* .int{
-    height: 50px;
-    width: 50px;
-} */
-
 nav>ul {
     list-style: none;
     display: flex;
@@ -61,24 +56,7 @@ nav> ul:hover li a:not(:hover) {
     background-color: rgb(20, 15, 23);
     border-radius: 29.5px;
     height: 100vh;
-    /* animation-name: fadeIn;
-    animation-duration: 1s;
-    animation-delay: 1s;
-    animation-fill-mode: forwards; */
-    /* IMPORTANT */
-    /* opacity: 0; */
-    /* Start hidden */
 }
-/* 
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-    }
-
-    to {
-        opacity: 1;
-    }
-} */
 
 .contents {
     color: white !important;
@@ -89,7 +67,6 @@ nav> ul:hover li a:not(:hover) {
 
 .gyan {
     margin-top: 10vh;
-
 }
 
 .namealign {
@@ -120,7 +97,6 @@ input[type="button"] {
     color: rgba(219, 98, 243, 0.489);
     font-size: 30px;
     margin-right: 30px;
-
 }
 
 .scroll {
@@ -167,9 +143,6 @@ input[type="button"] {
     animation-duration: 1s;
     animation-delay: 1s;
     animation-fill-mode: forwards;
-    /* IMPORTANT */
-    /* opacity: 0; */
-    /* Start hidden */
 }
 
 .img2 img {
@@ -209,7 +182,6 @@ input[type="button"] {
     animation-duration: 1s;
     animation-delay: 1s;
     animation-fill-mode: forwards;
-    /* opacity: 0; */
     display: flex;
 }
 
@@ -280,12 +252,6 @@ input[type="button"] {
     border-radius: 29.5px;
     height: 100vh;
     position: relative;
-    /* animation-name: fadeIn;
-    animation-duration: 1s;
-    animation-delay: 1s;
-    animation-fill-mode: forwards;
-    opacity: 0; */
-    /* display: flex; */
 }
 .projects{
     display: flex;
@@ -329,17 +295,6 @@ input[type="button"] {
   opacity: 0;
   pointer-events: none;
 }
-
-/* body {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    margin: 0;
-    background: #222;
-    font-family: 'Arial', sans-serif;
-    overflow: hidden;
-} */
 
 .name {
     font-size: 15rem;
@@ -452,96 +407,170 @@ input[type="button"] {
     }
 }
 
-@media (max-width:768px){
+/* ============================================================
+   RESPONSIVE — only additions below, nothing above changed
+   ============================================================ */
+
+@media (max-width: 768px){
+    /* NAV */
+    nav > ul {
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+    nav > ul > li {
+        padding: 4px 10px;
+        font-size: 13px;
+    }
+
+    /* PRELOADER */
+    .name {
+        font-size: 4rem;
+    }
+
+    /* HOME */
+    #home {
+        height: auto;
+        min-height: 100vh;
+    }
     .contents{
         flex-direction: column;
         position: relative;
         margin-left: 25px;
+        gap: 0;
     }
     .gyan{
         margin-top: 5vh;
         margin-left: 0px;
         position: relative;
         z-index: 1;
-        width: 50vw;
+        width: 90vw;
     }
     .gyan h1{
-        font-size: 25px;
+        font-size: 22px;
     }
-    .img1 .follow{
-        padding: 0;
-        margin: 0;
-        position: absolute;
-        top: 50%;
-        right: 25%;
-        margin-left: 25%;
-        transform: translateY(-50%);
-        z-index: 2;
-        pointer-events: none;
+    .text1 {
+        font-size: 28px;
+    }
+    .buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
     }
     .contents .buttons .button1{
-        width: max-content;
-        padding: 10px;
+        width: auto;
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+    .scroll {
+        margin-left: 0;
+    }
+    .img1 .follow{
+        width: 90vw;
+        height: 45vh;
+        left: 0;
+        margin-top: 20px;
+        margin-right: 0;
+        position: relative;
     }
 
+    /* ABOUT */
+    #about {
+        height: auto;
+        min-height: 100vh;
+        gap: 10px;
+        flex-direction: column;
+        padding: 20px;
+    }
     .img2 img{
-        width: 300px;
-        height: 60vh;
-        margin-left: 30%;
+        width: 55vw;
+        height: auto;
+        margin-left: auto;
+        margin-right: auto;
+        display: block;
     }
-
     #about .content1{
         margin-top: 20px;
         margin-left: 10px;
     }
-
     #about .content1 p{
         width: auto;
         margin-left: 10px;
-    }
-
-    #about{
-        gap: 10px;
-        flex-direction: column;
-    }
-
-    .ok1{
-        margin-top: 35%;
-    }
-     #services  .card{
-        height: 50vw;
-        margin-left: 12px;
-     }
-
-    .ok2{
-        margin-top: -20vh;
-    }
-    #project .prop{
-        width: 50vw;
-    }
-
-    #project .testinomials{
-        height: 40vh;
-    }
-
-    #project .testinomials p{
         font-size: 14px;
     }
-    #project .testinomials .ok3{
-        margin-left: -30vh;
+    .skills {
+        flex-wrap: wrap;
+        font-size: 28px;
     }
+
+    /* SERVICES */
+    #services {
+        height: auto;
+        min-height: 100vh;
+        flex-direction: column;
+    }
+    #services .card{
+        width: calc(100% - 40px);
+        height: auto;
+        min-height: 200px;
+        margin: 10px 20px;
+    }
+    .card:hover {
+        width: calc(100% - 40px);
+    }
+
+    /* PROJECTS */
+    #project {
+        height: auto;
+        min-height: 100vh;
+    }
+    #project .prop img{
+        height: 35vh;
+        width: 70vw;
+    }
+    #project .testinomials{
+        width: 90vw;
+        margin-left: 5vw;
+        height: auto;
+        min-height: 30vh;
+    }
+    #project .testinomials p{
+        font-size: 13px;
+    }
+    #project .testinomials .ok3{
+        padding-left: 0 !important;
+        margin-left: 0;
+        text-align: right;
+    }
+
+    /* SECTION HEADINGS */
+    .ok1{
+        margin-top: 20px !important;
+    }
+    .ok2{
+        margin-top: 20px !important;
+        margin-left: 35vw !important;
+    }
+
+    /* CONTACT */
     #contact{
         width: 95%;
-        margin-top: 80px;
+        height: auto;
+        flex-direction: column;
+        margin-top: 40px;
         margin-left: 15px;
         margin-right: 15px;
         margin-bottom: 30px;
-        gap:2vh;
+        gap: 20px;
+        padding: 20px;
+    }
+    .connect-slot {
+        margin-top: 0;
+        line-height: 2;
     }
     #contact .connect{
         margin-left: 0px;
-        height: 54vh;
-        width: 48vh;
+        height: auto;
+        width: 100%;
     }
     #contact .connect-slot h1{
         margin-left: 12px;
@@ -551,9 +580,43 @@ input[type="button"] {
         margin-left: 12px;
         font-size: 15px;
     }
-
     #contact .connect form input, #contact .connect form textarea{
         margin: 5px;
+        width: calc(100% - 10px);
     }
-    
+}
+
+@media (max-width: 480px) {
+    .name {
+        font-size: 3rem;
+    }
+    nav > ul > li {
+        padding: 3px 7px;
+        font-size: 12px;
+    }
+    .gyan h1 {
+        font-size: 18px;
+    }
+    .text1 {
+        font-size: 20px;
+    }
+    .img1 .follow {
+        height: 38vh;
+    }
+    .img2 img {
+        width: 65vw;
+    }
+    #project .prop img {
+        height: 28vh;
+        width: 80vw;
+    }
+    #project .testinomials {
+        width: 95vw;
+        margin-left: 2.5vw;
+    }
+    #contact {
+        margin-left: 10px;
+        margin-right: 10px;
+        padding: 15px;
+    }
 }
