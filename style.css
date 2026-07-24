@@ -17,6 +17,11 @@ body {
     overflow-x: hidden !important;
 }
 
+/* Safety net: media never overflows its box, regardless of screen size */
+img, video, spline-viewer {
+    max-width: 100%;
+}
+
 nav {
     margin-top: 30px;
     background-color: rgba(219, 98, 243, 0.295);
@@ -350,6 +355,9 @@ input[type="button"] {
     margin-bottom: 100px;
 }
 
+.ok1{
+    margin-left: 45%;
+}
 .connect-slot {
     line-height: 7vh;
     margin-top: 10vh;
@@ -381,7 +389,8 @@ input[type="button"] {
 }
 
 .text1{
-    font-size: 5em;
+    font-size: 2em;
+    padding-left: 25px;
     letter-spacing: 3px;
     border-right: 5px solid rgba(219, 98, 243, 0.795);
     width: 100%;
@@ -410,6 +419,56 @@ input[type="button"] {
 /* ============================================================
    RESPONSIVE — only additions below, nothing above changed
    ============================================================ */
+
+/* TABLET (e.g. iPad portrait/landscape, small laptops) */
+@media (max-width: 1024px) {
+    .contents {
+        margin-left: 4vh;
+        gap: 4vh;
+    }
+    .img1 .follow {
+        width: 45vw;
+        height: 60vh;
+        left: 0;
+        margin-right: 0;
+    }
+    input[type="button"] {
+        width: auto;
+        padding: 10px 20px;
+    }
+
+    #about {
+        gap: 4vw;
+        padding: 20px;
+    }
+    .img2 img {
+        width: 30vw;
+        height: 55vh;
+        margin-left: 20px;
+    }
+    .content1 p {
+        width: 50vw;
+    }
+
+    .card {
+        margin: 20px;
+    }
+
+    .prop img {
+        width: 45vw;
+    }
+
+    #contact {
+        margin-left: 5vw;
+        margin-right: 5vw;
+        gap: 5vw;
+    }
+    .connect {
+        margin-left: 0;
+        width: 340px;
+        height: 380px;
+    }
+}
 
 @media (max-width: 768px){
     /* NAV */
@@ -449,7 +508,8 @@ input[type="button"] {
         font-size: 22px;
     }
     .text1 {
-        font-size: 28px;
+        font-size: 38px;
+        padding-left: 10px;
     }
     .buttons {
         display: flex;
@@ -599,9 +659,13 @@ input[type="button"] {
     }
     .text1 {
         font-size: 20px;
+        padding-left: 6px;
     }
     .img1 .follow {
         height: 38vh;
+    }
+    .ok1{
+        margin-left: 20%;
     }
     .img2 img {
         width: 65vw;
